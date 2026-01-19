@@ -1,6 +1,14 @@
 # Transparent PNG Generator
 
-A Python script that creates transparent PNG images with a specified aspect ratio.
+A Python script that creates transparent PNG images with a specified aspect ratio. This was inspired by a post online that you can provide Nano Banana with transparent PNGs as an attachment of the prompt to guide it towards changing the aspect ratio of the output.
+
+Append the following at the end of your prompt:
+
+```
+Use the aspect ratio and dimensions of the attached reference image exactly
+```
+
+This doesn't guarantee success but tends to help.
 
 ## Requirements
 
